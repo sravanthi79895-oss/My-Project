@@ -13,7 +13,7 @@
     .scroll{
         height: 100%;
         font-size: 1.3rem;
-        transform: translatex(100%);
+        transform: translateX(100%);
         transition: all 1s linear 0s;
         backdrop-filter: blur(5px) brightness(50%);
         color: white;
